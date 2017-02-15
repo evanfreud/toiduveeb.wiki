@@ -12,7 +12,7 @@ Ajakulu projektile:
 
 Reemet - 10+ tundi nädalas <br/>
 Daniil -  <br/>
-Ilja -   <br/>
+Ilja -   4+ tundi nädalas <br/>
 
 Kokkusaamine toimub praktikumis.
 

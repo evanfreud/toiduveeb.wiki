@@ -4,9 +4,9 @@ Kasutame HTML/CSS + Boostrap, Javascript, PHP, MySQL
 
 Rollid:
 
-HTML/CSS + Bootstrap - Reemet
-Javascript - Daniil
-PHP + MySQL - Ilja
+HTML/CSS + Bootstrap - Reemet  <br/>
+Javascript - Daniil       <br/>
+PHP + MySQL - Ilja      </br>
 
 Ajakulu projektile:
 

@@ -10,9 +10,9 @@ PHP + MySQL - Ilja      </br>
 
 Ajakulu projektile:
 
-Reemet - 10+ tundi nädalas
-Daniil -
-Ilja - 
+Reemet - 10+ tundi nädalas <br/>
+Daniil -  <br/>
+Ilja -   <br/>
 
 Kokkusaamine toimub praktikumis.
 
@@ -35,7 +35,7 @@ Kogu tegevus toimub kolmes osas:
 2) Jooksvalt kontrollitavate ülesannete täitmine
 3) Veebirakenduse loomisel tekkivate selliste ülesannete täitmine, mis ei kuulu nõutavate tehniliste võtete hulka
 
-NÕUTAVATE TEHNILISTE VÕTETE IMPLEMENTEERIMINE:
+NÕUTAVATE TEHNILISTE VÕTETE IMPLEMENTEERIMINE: <br/>
 
 Kokku: 76 punkti.
 
@@ -46,12 +46,13 @@ Kolme raske võtte täitmise tähtaeg on 6. etapp, nendeks võteteks on
 Automaattestid, jõudlustestid, päringute arvu ja mahu piiramine.
 Need võtted teeme viimasena.
 
-JOOKSVALT KONTROLLITAVATE ÜLESANNETE TÄITMINE:
+JOOKSVALT KONTROLLITAVATE ÜLESANNETE TÄITMINE: <br/>
+
 Nende nõuete täitmist tuleb jälgida algusest peale ning kontrollida enne iga etapi lõppu.
 WCAG 2.0 standardid on tasemete kaupa (A, AA ja AAA) toodud järgneval lehel:
 https://www.wuhcag.com/wcag-checklist/
 
-VEEBIRAKENDUSE LOOMISEL TEKKIVAD SELLISED ÜLESANDED, MIS EI KUULU NÕUTAVATE TEHNILISTE VÕTETE HULKA
+VEEBIRAKENDUSE LOOMISEL TEKKIVAD SELLISED ÜLESANDED, MIS EI KUULU NÕUTAVATE TEHNILISTE VÕTETE HULKA <br/>
 Need ülesanded tulenevad meie veebirakenduse iseärasustest. Võimalikud sellised ülesanded:
 
 1. Toodete lisamine ostukorvi

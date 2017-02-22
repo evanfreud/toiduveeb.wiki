@@ -11,7 +11,7 @@ PHP + MySQL - Ilja      </br>
 Ajakulu projektile:
 
 Reemet - 10+ tundi nädalas <br/>
-Daniil -  <br/>
+Daniil - 6+ tundi nädalas<br/>
 Ilja -   4+ tundi nädalas <br/>
 
 Kokkusaamine toimub praktikumis.

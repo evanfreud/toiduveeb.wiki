@@ -2,25 +2,25 @@
 
 1. ETAPP <br />
 1.10 Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)       1p      <br />
-2.5 Veebilehel sisu esitamine kaardil                                          3*(1+3*0.2) = 4.8p <br />
-2.8 mitmekeelne kasutajaliides						       3*(1+3*0.2) = 4.8p <br />
+2.5 Veebilehel sisu esitamine kaardil                                          3*(1+0.6) = 4.8p <br />
+2.8 mitmekeelne kasutajaliides						       3*(1+0.6) = 4.8p <br />
 2.10 Prototüüp (tähtajaline, 1. etapp)					       3p <br />
 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)               6p <br />
 3.6 Projektiplaan (tähtajaline, 1. etapp)                                      3p <br />
 									       KOKKU: 22.6p <br />
-2. ETAPP 
-1.1 Andmete salvestamine andmebaasi                       1*(1+2*0.2) = 1.4p <br />
-1.2 Andmebaasi andmete esitamine (sh. JOIN lause)	  1*(1+2*0.2) = 1.4p <br />
-1.3 Agregeeritud andmete esitamine                        1*(1+2*0.2) = 1.4p <br />
+2. ETAPP <br />
+1.1 Andmete salvestamine andmebaasi                       1*(1+0.4) = 1.4p <br />
+1.2 Andmebaasi andmete esitamine (sh. JOIN lause)	  1*(1+0.4) = 1.4p <br />
+1.3 Agregeeritud andmete esitamine                        1*(1+0.4) = 1.4p <br />
 1.4 Javascript-ga lehel muudatuste tegemine vastusena  <br />
-kasutaja tegevustele.                                     1*(1+2*0.2) = 1.4p <br />
-1.5 Leheosade hilisem laadimine                           1*(1+2*0.2) = 1.4p <br />
-1.6 interaktiivne ehk rakendusesisene abiinfo             1*(1+2*0.2) = 1.4p <br />
-1.7 AJAX viited (bookmarks)                               1*(1+2*0.2) = 1.4p <br />
+kasutaja tegevustele.                                     1*(1+0.4) = 1.4p <br />
+1.5 Leheosade hilisem laadimine                           1*(1+0.4) = 1.4p <br />
+1.6 interaktiivne ehk rakendusesisene abiinfo             1*(1+0.4) = 1.4p <br />
+1.7 AJAX viited (bookmarks)                               1*(1+0.4) = 1.4p <br />
 1.8 Meldimise (i.k. log in) järel näidatakse lehte,  <br />
-millele kasutaja soovis minna (st. millele viidati)       1*(1+2*0.2) = 1.4p <br />
+millele kasutaja soovis minna (st. millele viidati)       1*(1+0.4) = 1.4p <br />
 1.9 CDN failide test: kui CDN serverile ligipääs puudub  <br />
-kasutatakse kohalikku faili                               1*(1+2*0.2) = 1.4p <br />
+kasutatakse kohalikku faili                               1*(1+0.4) = 1.4p <br />
 							  KOKKU: 12.6p <br />
  <br />
 3. ETAPP <br />

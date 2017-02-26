@@ -40,7 +40,7 @@ kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)   
  <br />
 5. ETAPP <br />
 Võtted, mida neljandaks etapiks ei jõudnud teha						 <br />	  
- <br />
+
 6. ETAPP <br />
 3.2 Päringute arvu ja mahu piiramine (tähtajaline, 6. etapp) 6p <br />
 3.3 Automaattestid (tähtajaline, 6. etapp)                   6p <br />

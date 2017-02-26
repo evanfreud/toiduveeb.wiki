@@ -24,7 +24,7 @@ kasutatakse kohalikku faili                               1*(1+2*0.2) = 1.4p <br
 							  KOKKU: 12.6p <br />
  <br />
 3. ETAPP <br />
-2.1 Andmete surumine (st. data push)					        3*(1+0.2) = 3.6p <br />	 
+2.1 Andmete surumine (st. data push)					        3*(1+0.2) = 3.6p  
 2.4 AJAX kasutamine							        3*(1+0.2) = 3.6p <br />
 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust                     3*(1+0.2) = 3.6p <br />
 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega  <br />

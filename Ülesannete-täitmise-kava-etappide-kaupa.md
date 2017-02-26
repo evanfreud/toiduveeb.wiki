@@ -50,14 +50,14 @@ Võtted, mida neljandaks etapiks ei jõudnud teha						 <br />
 Funktsionaalsus - 5p. <br />
 Jooksvalt kontrollitavad ülesanded - 72p <br />
 
-1. etapist alates keskendume järgnevale: <br />
+Etapist 1 alates keskendume järgnevale: <br />
 (X)HTML kehtivus - 2p/etapp <br />
 CSS kehtivus - 2p/etapp <br />
 Kujundus, sisu, loogika eraldatud - 2p/etapp <br />
 Veebilehitsejate tugi - 1p/etapp <br />
 Aknasuuruste tugi - 1p/etapp <br />
  <br />
-2. etapist alates keskendume järgnevale: <br />
+Etapist 2 alates keskendume järgnevale: <br />
 WCAG 2.0 standard - 2p/etapp <br />
 Heade praktikate jälgimine - 3p/etapp <br />
  <br />

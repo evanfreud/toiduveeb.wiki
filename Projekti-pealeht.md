@@ -18,6 +18,8 @@ Kokkusaamine toimub praktikumis.
 
 Kasutame Scrum metoodikat, s.t valime iga nädal ülesanded, mida järgneva nädala jooksul tuleb ära teha, peale mida valime uued ülesanded jne.
 Ülesannete nimekiri ja jaotus on GitHubis.
+Ülesannete täitmise kava etappide kaupa on lehel 
+https://github.com/evanfreud/toiduveeb/wiki/%C3%9Clesannete-t%C3%A4itmise-kava-etappide-kaupa
 
 ETAPID
 

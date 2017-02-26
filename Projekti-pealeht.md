@@ -34,8 +34,8 @@ Etapp 7 (2n)	21.05
 
 Kogu tegevus toimub kolmes osas:
 
-1) Nõutavate tehniliste võtete implementeerimine
-2) Jooksvalt kontrollitavate ülesannete täitmine
+1) Nõutavate tehniliste võtete implementeerimine <br />
+2) Jooksvalt kontrollitavate ülesannete täitmine <br />
 3) Veebirakenduse loomisel tekkivate selliste ülesannete täitmine, mis ei kuulu nõutavate tehniliste võtete hulka
 
 NÕUTAVATE TEHNILISTE VÕTETE IMPLEMENTEERIMINE: <br/>

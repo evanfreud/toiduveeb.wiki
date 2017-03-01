@@ -2,8 +2,6 @@
 
 1. ETAPP <br />
 1.10 Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)       1p      <br />
-2.5 Veebilehel sisu esitamine kaardil                                          3*(1+0.6) = 4.8p <br />
-2.8 mitmekeelne kasutajaliides						       3*(1+0.6) = 4.8p <br />
 2.10 Prototüüp (tähtajaline, 1. etapp)					       3p <br />
 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)               6p <br />
 3.6 Projektiplaan (tähtajaline, 1. etapp)                                      3p <br />
@@ -21,6 +19,7 @@ kasutaja tegevustele.                                     1*(1+0.4) = 1.4p <br /
 millele kasutaja soovis minna (st. millele viidati)       1*(1+0.4) = 1.4p <br />
 1.9 CDN failide test: kui CDN serverile ligipääs puudub  <br />
 kasutatakse kohalikku faili                               1*(1+0.4) = 1.4p <br />
+2.5 Veebilehel sisu esitamine kaardil                     3*(1+0.6) = 4.8p <br />
 							  KOKKU: 12.6p <br />
  <br />
 3. ETAPP <br />
@@ -29,6 +28,7 @@ kasutatakse kohalikku faili                               1*(1+0.4) = 1.4p <br /
 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust                     3*(1+0.2) = 3.6p <br />
 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega  <br />
 kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)     3*(1+0.2) = 3.6p <br />
+2.8 mitmekeelne kasutajaliides						        3*(1+0.6) = 4.8p <br />
 										KOKKU: 14.4p <br />
  <br />
 4. ETAPP <br />

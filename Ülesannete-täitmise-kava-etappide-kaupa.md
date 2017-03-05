@@ -4,8 +4,8 @@
 1.10 Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)       1p      <br />
 2.10 Prototüüp (tähtajaline, 1. etapp)					       3p <br />
 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)               6p <br />
-3.6 Projektiplaan (tähtajaline, 1. etapp)                                      3p <br />
-									       KOKKU: 22.6p <br />
+3.6 Projektiplaan (tähtajaline, 1. etapp)                                      6p <br />
+									       KOKKU: 16p <br />
 2. ETAPP <br />
 1.1 Andmete salvestamine andmebaasi                       1*(1+0.4) = 1.4p <br />
 1.2 Andmebaasi andmete esitamine (sh. JOIN lause)	  1*(1+0.4) = 1.4p <br />
@@ -19,8 +19,8 @@ kasutaja tegevustele.                                     1*(1+0.4) = 1.4p <br /
 millele kasutaja soovis minna (st. millele viidati)       1*(1+0.4) = 1.4p <br />
 1.9 CDN failide test: kui CDN serverile ligipääs puudub  <br />
 kasutatakse kohalikku faili                               1*(1+0.4) = 1.4p <br />
-2.5 Veebilehel sisu esitamine kaardil                     3*(1+0.6) = 4.8p <br />
-							  KOKKU: ...p <br />
+2.5 Veebilehel sisu esitamine kaardil                     3*(1+0.4) = 4.2p <br />
+							  KOKKU: 16.8p <br />
  <br />
 3. ETAPP <br />
 2.1 Andmete surumine (st. data push)					        3*(1+0.2) = 3.6p  
@@ -28,8 +28,8 @@ kasutatakse kohalikku faili                               1*(1+0.4) = 1.4p <br /
 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust                     3*(1+0.2) = 3.6p <br />
 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega  <br />
 kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)     3*(1+0.2) = 3.6p <br />
-2.8 mitmekeelne kasutajaliides						        3*(1+0.6) = 4.8p <br />
-										KOKKU: ...p <br />
+2.8 mitmekeelne kasutajaliides						        3*(1+0.2) = 3.6p <br />
+										KOKKU: 18p <br />
  <br />
 4. ETAPP <br />
 2.2 Pangalingi kasutamine						          3p <br />

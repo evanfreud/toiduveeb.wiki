@@ -17,3 +17,16 @@ Siin on etappide kaupa toodud ülesannete nimekiri, mille oleme ära teinud. <br
 2.5 - Veebilehe sisu esitamine kaardil ("Meist" menüüs on Google map, märgendile klõpsates suurendab või näitab lisainfot) 
 <br />
 2.9 - Autoriseerimine (Registreerimine ja profiiliaken) 
+
+**3. ETAPP**
+
+2.3 Autentimine (Facebook) (Logi sisse lehel saab FB abil sisse logida) <br />
+
+2.4 AJAX kasutamine (Toodete lehel toimub erinevate kategooriate toodete laadimine andmebaasist JSON abil, tooteid kuigi palju veel ei ole) <br />
+
+2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsusest (Tarne leheküljel olev interaktiivne kaart
+on kasutatav ilma internetiühenduseta, kuid enne tuleb online ajal Tarne lehele minna, et
+veebilehitseja selle lehekülje koos sealse funktsionaalsusega ära Cache'iks) <br />
+
+2.8 Mitmekeelne kasutajaliides (veebilehe ülevalt vasakul nurgas on vastavad keelevalikud, veebileht tõlgitakse
+php assotsiatiivsete massiivide abil, nagu praktikumis näidati) 

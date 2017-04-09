@@ -30,3 +30,9 @@ veebilehitseja selle lehekülje koos sealse funktsionaalsusega ära Cache'iks) <
 
 2.8 Mitmekeelne kasutajaliides (veebilehe ülevalt vasakul nurgas on vastavad keelevalikud, veebileht tõlgitakse
 php assotsiatiivsete massiivide abil, nagu praktikumis näidati) 
+
+
+**4. ETAPP**
+
+1.6 Interaktiivne ehk rakendusesisene abiinfo (registreerimislehel tekstiväljale minnes tekib paremale
+kast koos kirjaga, missugused sisendid on lubatud, kuigi sisendikontrolli tegelikult ei ole veel..)

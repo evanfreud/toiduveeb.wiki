@@ -36,3 +36,14 @@ php assotsiatiivsete massiivide abil, nagu praktikumis näidati)
 
 1.6 Interaktiivne ehk rakendusesisene abiinfo (registreerimislehel tekstiväljale minnes tekib paremale
 kast koos kirjaga, missugused sisendid on lubatud, kuigi sisendikontrolli tegelikult ei ole veel..)
+
+**5. ETAPP**
+
+1.3 Agregeeritud andmete esitamine (pealehel tootemenüü pean on arvutatud toodete arv ja keskmine hind 
+andmebaasi tabeli sql funktsiooni AVG abil) <br />
+
+1.8 Meldimise järel näidatakse lehte, kuhu kasutaja soovis minna (ostukorvis "soorita ost" nuppu vajutades tuleb sisse logida, peale mida suunatakse ostu sooritamise lehele). <br />
+
+2.1 Andmete surumine (kui andmebaasi lisatakse toode, siis see lisatakse automaatselt ka pealehe toodete tabelisse) <br />
+
+2.2 Pangalingi kasutamine (ostukorvis "soorita ost" nuppu vajutades suunatakse ostu sooritamise lehele, kus on pangalink)

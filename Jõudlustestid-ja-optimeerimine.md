@@ -63,6 +63,17 @@ Enne:
 
 ![](http://i67.tinypic.com/wt6s82.png)
 
+Optimeerimisvõtted olid järgnevad:
+- pildimahtude vähendamine
+- css'i ja javascripti minimeerimine
+- GZIP pakkimine veebiserveris
+
+Pildimahtude vähendamine oli kõige olulisem, kuna suurem osa laadimisajast kulus piltide laadimisele.
+Html'faile ei minimeerinud, kuna see on riskantsem ning võib veebilehte rikkuda.
+GZIP pakkimine toimus cPanel'is veebilehe optimeerimise menüüs.
+Asünkroonimist ei võtnud kasutusele, kuna millepärast veebileht ei laadinud asünkroonitud javascript faile,
+mistõttu jäi suurem osa funktsionaalsusest veebilehel puudu.
+
 Pärast:
 ![](http://i68.tinypic.com/j8eeyh.png)
 

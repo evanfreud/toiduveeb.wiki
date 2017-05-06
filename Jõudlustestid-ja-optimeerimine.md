@@ -38,6 +38,7 @@ Pärast:
 ![](http://i63.tinypic.com/izars2.png)
 
 **Javascripti ja CSS laadimine** <br/>
+CSS ja Javascript failidest võtab kõige rohkem aega bootstrap ja jquery failide laadimine. <br />
 Enne:
 ![](http://i67.tinypic.com/v66ez7.png)
 Pärast:

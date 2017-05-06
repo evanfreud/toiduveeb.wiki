@@ -8,6 +8,8 @@ mahtunud korraga ekraanile, on testid jaotatud eraldi neljaks: <br />
 - erinevate kategooriate toodete piltide laadimine pealehel <br />
 - javascript ja css failide laadimine <br />
 
+Tulemused on toodud paarikaupa: enne ja pärast optimeerimist. <br />
+
 Testi ajal on simuleeritud kasutaja liikumist ja tegevust erinevatel lehekülgedel, registreerimist,
 sisselogimist, toodete ostukorvi lisamist, jne.. 
 

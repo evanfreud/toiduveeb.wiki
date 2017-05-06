@@ -72,9 +72,11 @@ Pildimahtude vähendamine oli kõige olulisem, kuna suurem osa laadimisajast kul
 Html'faile ei minimeerinud, kuna see on riskantsem ning võib veebilehte rikkuda. <br />
 GZIP pakkimine toimus cPanel'is veebilehe optimeerimise menüüs.
 Asünkroonimist ei võtnud kasutusele, kuna millepärast veebileht ei laadinud asünkroonitud javascript faile,
-mistõttu jäi suurem osa funktsionaalsusest veebilehel puudu.
+mistõttu jäi suurem osa funktsionaalsusest veebilehel puudu. <br />
 
-Pärast:
+Andmed jõudluse paranemisest on toodud üleval olevates tabelites "Pärast:" ning all on toodud
+Google PageSpeedi tulemus pärast veebilehe optimeerimist. <br />
+
 ![](http://i68.tinypic.com/j8eeyh.png)
 
 ![](http://i67.tinypic.com/2i1p9ut.png)

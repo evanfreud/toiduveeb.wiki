@@ -46,7 +46,7 @@ Pärast:
 
 **Optimeerimiseelsed laadimisajad olid üldiselt väga pikad, mis võib olla põhjustatud sellest,
 et keegi teine tegi samal ajal jõudlusteste.** <br />
-Millegipärast tekkis testi ajal kogu aeg HTTP request error (tabelite ülemine rida), mille käitlemine
+Millegipärast tekkis testi ajal kogu aeg HTTP Request error (tabelite ülemine rida), mille käitlemine
 võttis testi ajal väga palju aega (20-40 sekundit), mistõttu on antud testis päringule mitte vastamise
 ülemiseks ajapiiriks seatud 2 sekundit, peale mida ootamine lõpetatakse. <br />
 

@@ -45,7 +45,7 @@ Pärast:
 ![](http://i65.tinypic.com/minkvb.png)
 
 **Optimeerimiseelsed laadimisajad olid üldiselt väga pikad, mis võib olla põhjustatud sellest,
-et keegi teine korraldas samal ajal jõudlusteste.** <br />
+et keegi teine tegi samal ajal jõudlusteste.** <br />
 
 ## Optimeerimine
 Enne:

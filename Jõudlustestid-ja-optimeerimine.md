@@ -51,6 +51,13 @@ võttis testi ajal väga palju aega (20-40 sekundit), mistõttu on antud testis 
 ülemiseks ajapiiriks seatud 2 sekundit, peale mida ootamine lõpetatakse. <br />
 
 ## Optimeerimine
+Google PageSpeed andis optimeerimiseelsele Toiduveebi lehele telefoni- ja arvutikasutuse korral vastavalt 48/100 ja 51/100 
+punkti. PageSpeedi soovitused veebilehe optimeerimiseks olid järgnevad:
+- pildimahtude vähendamine
+- html'i, css'i ja javascripti minimeerimine
+- GZIP pakkimine veebiserveris
+- javascript'i ja css'i asünkroonimine
+
 Enne:
 ![](http://i65.tinypic.com/6omqsg.png)
 

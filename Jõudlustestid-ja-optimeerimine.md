@@ -68,7 +68,7 @@ Optimeerimisvõtted olid järgnevad:
 - css'i ja javascripti minimeerimine
 - GZIP pakkimine veebiserveris
 
-Pildimahtude vähendamine oli kõige olulisem, kuna suurem osa laadimisajast kulus piltide laadimisele.
+Pildimahtude vähendamine oli kõige olulisem, kuna suurem osa laadimisajast kulus piltidele.
 Html'faile ei minimeerinud, kuna see on riskantsem ning võib veebilehte rikkuda. <br />
 GZIP pakkimine toimus cPanel'is veebilehe optimeerimise menüüs.
 Asünkroonimist ei võtnud kasutusele, kuna millepärast veebileht ei laadinud asünkroonitud javascript faile,

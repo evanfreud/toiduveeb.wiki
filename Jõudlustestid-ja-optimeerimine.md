@@ -15,8 +15,8 @@ Tulemused on toodud paarikaupa: enne ja pärast optimeerimist. Sinisega on värv
 näitavad faile, mille laadimine võttis rohkem aega.<br />
 
 **Veebilehtede laadimine** <br/>
-Kõige rohkem võttis aega lehtede "pealeht", "tarne", "meist", "registreerimine", mida võib ka arvata,
-sest pealeht on kõige sisulisem, "meist" lehel on google map ja"tarne" lehel on interaktiivne kaart. <br />
+Kõige rohkem võttis aega lehtede "pealeht", "tarne", "meist" ja "registreerimine" laadimine, mida võib ka arvata,
+sest pealeht on kõige sisulisem, "meist" lehel on google map ja "tarne" lehel on interaktiivne kaart. <br />
 Enne:
 ![](http://i65.tinypic.com/314scnq.png)
 

@@ -12,7 +12,7 @@ Testi ajal on simuleeritud kasutaja liikumist ja tegevust erinevatel lehekülged
 sisselogimist, toodete ostukorvi lisamist, jne..  <br />
 
 Tulemused on toodud paarikaupa: enne ja pärast optimeerimist. Sinisega on värvitud need read, mis
-näitavad faile, mille laadimine võttis kõige rohkem aega.<br />
+näitavad faile, mille laadimine võttis rohkem aega.<br />
 
 **Veebilehtede laadimine** <br/>
 Kõige rohkem võttis aega lehtede "pealeht", "tarne", "meist", "registreerimine", mida võib ka arvata,

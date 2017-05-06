@@ -24,12 +24,14 @@ Pärast:
 ![](http://i65.tinypic.com/28kiut3.png)
 
 **Piltide laadimine** <br/>
+Veebilehel ringi liikudes osutub absoluutselt kõige ajakulukamaks toiminguks taustapildi laadimine. <br />
 Enne:
 ![](http://i67.tinypic.com/29xc4ti.png)
 Pärast:
 ![](http://i63.tinypic.com/21jsz8x.png)
 
 **Tootepiltide laadimine** <br/>
+Pealehel tooteid sirvides leiduvad mõned teistest piltidest tunduvalt mahukamad tootepildid. <br />
 Enne:
 ![](http://i64.tinypic.com/1fin40.png)
 Pärast:

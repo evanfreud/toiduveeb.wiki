@@ -1,4 +1,15 @@
-Jõudlustestid ja optimeerimine 
+Siia lehele on koondatud nii jõudlustestid kui ka optimeerimine. Optimeerimiseelsed ja
+optimeerimisjärgsed näitajad on saadud JMeteri abil.
+
+Kuna testi ajal veebilehel ringi liikudes laaditi alla palju faile ning nende nimekiri ei 
+mahtunud korraga ekraanile, on testid jaotatud eraldi neljaks: <br />
+- veebilehtede laadimine ilma muude ressurssideta <br />
+- veebilehtede laadimine koos sealsete piltidega <br />
+- erinevate kategooriate toodete piltide laadimine pealehel <br />
+- javascript ja css failide laadimine <br />
+
+Testi ajal on simuleeritud kasutaja liikumist ja tegevust erinevatel lehekülgedel, registreerimist,
+sisselogimist, toodete ostukorvi lisamist, jne.. 
 
 **Veebilehtede laadimine** <br/>
 Enne:

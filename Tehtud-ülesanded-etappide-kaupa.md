@@ -47,3 +47,14 @@ andmebaasi tabeli sql funktsiooni AVG abil) <br />
 2.1 Andmete surumine (kui andmebaasi lisatakse toode, siis see lisatakse automaatselt ka pealehe toodete tabelisse) <br />
 
 2.2 Pangalingi kasutamine (ostukorvis "soorita ost" nuppu vajutades suunatakse ostu sooritamise lehele, kus on pangalink)
+
+**6. ETAPP**
+
+6.1 Autentimine (ID-kaart) - näitame praktikumis <br />
+
+6.2 Päringute arvu ja mahu piiramine (info on lehel https://github.com/evanfreud/toiduveeb/wiki/J%C3%B5udlustestid-ja-optimeerimine ) <br />
+
+6.3 Automaattestid (info on lehel https://github.com/evanfreud/toiduveeb/wiki/Automaattestid) <br />
+
+6.4 Jõudlustestid (info on lehel https://github.com/evanfreud/toiduveeb/wiki/J%C3%B5udlustestid-ja-optimeerimine)
+

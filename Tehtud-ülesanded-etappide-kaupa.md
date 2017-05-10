@@ -50,11 +50,7 @@ andmebaasi tabeli sql funktsiooni AVG abil) <br />
 
 **6. ETAPP**
 
-6.1 Autentimine (ID-kaart) - näitame praktikumis <br />
-
 6.2 Päringute arvu ja mahu piiramine (info on lehel https://github.com/evanfreud/toiduveeb/wiki/J%C3%B5udlustestid-ja-optimeerimine ) <br />
-
-6.3 Automaattestid (info on lehel https://github.com/evanfreud/toiduveeb/wiki/Automaattestid) <br />
 
 6.4 Jõudlustestid (info on lehel https://github.com/evanfreud/toiduveeb/wiki/J%C3%B5udlustestid-ja-optimeerimine)
 

@@ -50,7 +50,11 @@ andmebaasi tabeli sql funktsiooni AVG abil) <br />
 
 **6. ETAPP**
 
-6.2 Päringute arvu ja mahu piiramine (info on lehel https://github.com/evanfreud/toiduveeb/wiki/J%C3%B5udlustestid-ja-optimeerimine ) <br />
+3.2 Päringute arvu ja mahu piiramine (info on lehel https://github.com/evanfreud/toiduveeb/wiki/J%C3%B5udlustestid-ja-optimeerimine ) <br />
 
-6.4 Jõudlustestid (info on lehel https://github.com/evanfreud/toiduveeb/wiki/J%C3%B5udlustestid-ja-optimeerimine)
+3.4 Jõudlustestid (info on lehel https://github.com/evanfreud/toiduveeb/wiki/J%C3%B5udlustestid-ja-optimeerimine)
+
+**7. ETAPP**
+
+3.3 Automaattestid - https://github.com/evanfreud/toiduveeb/wiki/Automaattestid
 
